@@ -4,11 +4,11 @@
 # Latest Blogs
 
 <!-- BLOG-POST-LIST:START -->
+- [[OP]计算机工程中的最优化方法](https://samuflore.top/posts/35c96a5f/)
 - [[DB]数据库理论概要](https://samuflore.top/posts/6c9ab102/)
 - [[CP]编译理论概要](https://samuflore.top/posts/34f4274a/)
 - [[C 語言系統級編程]2026 北航 C 语言系统级编程期末测试](https://samuflore.top/posts/ILuvCProg/)
 - [[C 語言系統級編程]存储期、作用域、命名空间与链接](https://samuflore.top/posts/fe3268af/)
-- [[CP] 2026 北航编译原理期中上机测试](https://samuflore.top/posts/6701fe23/)
 <!-- BLOG-POST-LIST:END -->
 
 # Statistics
